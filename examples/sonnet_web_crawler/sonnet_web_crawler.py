@@ -38,7 +38,7 @@ def find_relevant_page_via_map(objective, url, app, client):
 
         print(f"{Colors.YELLOW}Analyzing objective to determine optimal search parameter...{Colors.RESET}")
         completion = client.messages.create(
-            model="claude-3-5-sonnet-20241022",
+            model="claude-sonnet-4-20250514",
             max_tokens=1000,
             temperature=0,
             system="You are an expert web crawler. Respond with the best search parameter.",
@@ -97,7 +97,7 @@ def find_objective_in_top_pages(map_website, objective, app, client):
             """
         
             completion = client.messages.create(
-                model="claude-3-5-sonnet-20241022",
+                model="claude-sonnet-4-20250514",
                 max_tokens=1000,
                 temperature=0,
                 system="You are an expert web crawler. Respond with the relevant information in JSON format.",
